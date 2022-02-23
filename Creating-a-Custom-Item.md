@@ -32,8 +32,8 @@ public class TutorialItem extends CustomItem {
         return null;
     }
 }
-## Adding it to the game
 ```
+## Adding it to the game
 To make sure that we've done everything correct we'll add it into the game. In your main plugin class (the one that extends from `JavaPlugin`) we need to  make sure that ToasterAPI knows about this item. Missing this step will make the item not appear in game. We need to pass in the plugin that is creating it so items can be grouped together. Add `new <your class name>(this);` into your main plugin class.
 ```java
 public class ExamplePlugin extends JavaPlugin {
@@ -47,8 +47,8 @@ public class ExamplePlugin extends JavaPlugin {
         // ...
     }
 }
-## Adding functonality
 ```
+## Adding functionality
 After building your plugin, running `/creativemenu` the item should now appear in the menu. If you grab it out and try to use it, you'll notice that the item doesn't do anything special or custom. Here's where we program the logic for the item. ToasterAPI provides events for right clicking the item, left clicking the item and hitting an entity with the item. We'll start by making our sword give poison to whoever we hit. We override a function that passes  an [event](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/EventHandler.html). For the `entityHit()` function we override it gives us a [EntityDamageByEntityEvent](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageByEntityEvent.html) event.
 ```java
 public class TutorialItem extends CustomItem {
