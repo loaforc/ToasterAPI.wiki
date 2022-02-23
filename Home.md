@@ -1,0 +1,1 @@
+Welcome to the ToasterAPI wiki! This wiki provides documentation and tutorials.
